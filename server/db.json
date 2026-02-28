@@ -1,0 +1,59 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@test.com",
+      "password": "admin123",
+      "role": "admin",
+      "skills": [],
+      "experience": "expert",
+      "preferredRole": "fullstack",
+      "lookingFor": [],
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Organizer User",
+      "email": "organizer@test.com",
+      "password": "org123",
+      "role": "organizer",
+      "skills": ["React", "Node.js"],
+      "experience": "intermediate",
+      "preferredRole": "fullstack",
+      "lookingFor": [],
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Participant User",
+      "email": "participant@test.com",
+      "password": "part123",
+      "role": "participant",
+      "skills": ["JavaScript", "React"],
+      "experience": "beginner",
+      "preferredRole": "frontend",
+      "lookingFor": ["backend"],
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "hackathons": [
+    {
+      "id": 1,
+      "title": "AI Innovation Challenge",
+      "description": "Build AI solutions for real-world problems",
+      "theme": "Artificial Intelligence",
+      "skills": ["Python", "Machine Learning", "React"],
+      "difficulty": "intermediate",
+      "maxTeamSize": 4,
+      "organizerId": 2,
+      "status": "active",
+      "prize": "$5000",
+      "deadline": "2024-12-31",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "teams": [],
+  "invites": [],
+  "submissions": []
+}
